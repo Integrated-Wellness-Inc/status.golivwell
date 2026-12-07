@@ -10,10 +10,10 @@
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "94.02%",
-    "time": 1752,
-    "timeDay": 963,
-    "timeWeek": 1195,
-    "timeMonth": 1233,
+    "time": 1751,
+    "timeDay": 987,
+    "timeWeek": 1181,
+    "timeMonth": 1235,
     "timeYear": 2013,
     "dailyMinutesDown": {
       "2026-02-10": 30,
@@ -66,15 +66,15 @@
     "icon": "https://icons.duckduckgo.com/ip3/golivwell.com.ico",
     "slug": "marketing-site",
     "status": "up",
-    "uptime": "99.33%",
+    "uptime": "99.34%",
     "uptimeDay": "100.00%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.76%",
-    "time": 926,
-    "timeDay": 526,
-    "timeWeek": 784,
-    "timeMonth": 923,
+    "time": 925,
+    "timeDay": 343,
+    "timeWeek": 758,
+    "timeMonth": 918,
     "timeYear": 1101,
     "dailyMinutesDown": {
       "2026-01-11": 15,
@@ -98,12 +98,13 @@
     "uptimeMonth": "1.38%",
     "uptimeYear": "0.00%",
     "time": 550,
-    "timeDay": 378,
-    "timeWeek": 459,
-    "timeMonth": 468,
+    "timeDay": 334,
+    "timeWeek": 440,
+    "timeMonth": 467,
     "timeYear": 593,
     "dailyMinutesDown": {
-      "2026-12-06": 9,
+      "2026-12-07": 10,
+      "2026-12-06": 1440,
       "2026-12-05": 1440,
       "2026-12-04": 1440,
       "2026-12-03": 1440,
@@ -466,8 +467,7 @@
       "2025-12-11": 1440,
       "2025-12-10": 1440,
       "2025-12-09": 1440,
-      "2025-12-08": 1440,
-      "2025-12-07": 1440
+      "2025-12-08": 1440
     }
   }
 ]
