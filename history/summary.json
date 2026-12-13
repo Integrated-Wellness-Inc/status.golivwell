@@ -5,15 +5,15 @@
     "icon": "https://icons.duckduckgo.com/ip3/app.golivwell.com.ico",
     "slug": "admin-dashboard-site",
     "status": "up",
-    "uptime": "97.03%",
+    "uptime": "97.04%",
     "uptimeDay": "100.00%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "94.02%",
     "time": 1753,
-    "timeDay": 1147,
-    "timeWeek": 1229,
-    "timeMonth": 1253,
+    "timeDay": 1001,
+    "timeWeek": 1234,
+    "timeMonth": 1236,
     "timeYear": 2018,
     "dailyMinutesDown": {
       "2026-02-10": 30,
@@ -72,9 +72,9 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.76%",
     "time": 931,
-    "timeDay": 502,
-    "timeWeek": 863,
-    "timeMonth": 936,
+    "timeDay": 338,
+    "timeWeek": 836,
+    "timeMonth": 908,
     "timeYear": 1111,
     "dailyMinutesDown": {
       "2026-01-11": 15,
@@ -98,12 +98,13 @@
     "uptimeMonth": "1.38%",
     "uptimeYear": "0.00%",
     "time": 553,
-    "timeDay": 395,
-    "timeWeek": 498,
-    "timeMonth": 481,
-    "timeYear": 592,
+    "timeDay": 331,
+    "timeWeek": 492,
+    "timeMonth": 475,
+    "timeYear": 590,
     "dailyMinutesDown": {
-      "2026-12-12": 10,
+      "2026-12-13": 11,
+      "2026-12-12": 1440,
       "2026-12-11": 1440,
       "2026-12-10": 1440,
       "2026-12-09": 1440,
@@ -466,8 +467,7 @@
       "2025-12-17": 1440,
       "2025-12-16": 1440,
       "2025-12-15": 1440,
-      "2025-12-14": 1440,
-      "2025-12-13": 1440
+      "2025-12-14": 1440
     }
   }
 ]
